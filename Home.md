@@ -7,7 +7,7 @@ Tämä on harjoitustyön etusivu
 # XXXX-palvelun vaatimusmäärittely
 
 
-![](http://kor.ill.in.ua/m/610x385/1498479.jpg)
+![](https://gdb.rferl.org/1F2EB6B4-7BC2-42AA-95BC-2EB5BEAE5DFA_mw1024_mh1024_s.jpg)
 
 
 ### Tiedot
