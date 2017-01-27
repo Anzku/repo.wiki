@@ -58,11 +58,18 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
-# Persoona 1
+# Persoona 1 - "ei paras" opiskelja
 
 ![](https://i.imgur.com/D2vOo7o.png) 
 * Pekka Hölmöläinen 
+
 Opiskelu menee vaikeasti, keskiarvosana on 2, mutta Pakalla on korkea itsearviointi. Pekan mielestä hän osaa paljon enemmän, kuin opettajat huomaavat. Ei pysty laittaa itselle matalat arvosanat.
+
+# Persoona 2 - erittäin ahkera opiskelja
+![](https://imgur.com/V62AExm.png) 
+* Markus Viisas
+
+Ahkera opiskelija, opiskemu menee hienosti, keskiarvosana on 4,9. Markus on vaatimainen itselle ihminen. Markuksen mielestä hän ei ansaita maksimaalista arvosanaa, aina tuntuu, että työ ei ollut tehty riittävästi hyvin, hänen mielestä sen pitäisi olla vielä parempi, sen takia ei pysty antaa itselle korkeat arvosanat.
 
 
 ## Sidosryhmäkuva (Stakeholder map)
