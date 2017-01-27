@@ -56,7 +56,9 @@ qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non
 incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
 quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
 
+
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
+
 
 # Persoona 1 - "ei paras" opiskelja
 
@@ -64,6 +66,7 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 * Pekka Hölmöläinen 
 
 Opiskelu menee vaikeasti, keskiarvosana on 2, mutta Pakalla on korkea itsearviointi. Pekan mielestä hän osaa paljon enemmän, kuin opettajat huomaavat. Ei pysty laittaa itselle matalat arvosanat.
+
 
 # Persoona 2 - erittäin ahkera opiskelja
 ![](https://imgur.com/V62AExm.png) 
