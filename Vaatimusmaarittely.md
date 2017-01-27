@@ -66,6 +66,9 @@ qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non
 incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
 quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
 
+![](https://i.imgur.com/D2vOo7o.png) Pekka Hölmöläinen, opiskelu menee vaikeasti, keskiarvosana on 2, mutta Pakalla on korkea itsearviointi. Pekan mielestä hän osaa paljon enemmän, kuin opettajat huomaavat. Ei pysty laittaa itselle matalat arvosanat.
+
+
 ## Sidosryhmäkuva (Stakeholder map)
 
 ![](https://i.imgur.com/1Q77gpt.png)
