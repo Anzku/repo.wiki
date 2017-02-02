@@ -75,14 +75,14 @@ Opiskelu menee vaikeasti, keskiarvosana on 2, mutta Pakalla on korkea itsearvioi
 Ahkera opiskelija, opiskemu menee hienosti, keskiarvosana on 4,9. Markus on vaatimainen itselle ihminen. Markuksen mielestä hän ei ansaita maksimaalista arvosanaa, aina tuntuu, että työ ei ollut tehty riittävästi hyvin, hänen mielestä sen pitäisi olla vielä parempi, sen takia ei pysty antaa itselle korkeat arvosanat.
 
 # Persoona 3 - Opiskeljan kaveri
-![](https://imgur.com/RBiajCW)
+![](https://i.imgur.com/RBiajCW.png)
 * Linda Kiireinen
 
 Lindalla on aina kiire, ei hirveästi kiinnostunut tutustua materiaaliin, jota pitää arvioda, sen takia hän heittaa arvosanat perusteettomasti. Että arvosanat näyttäisi todellisimmalta, hän ei laita liian korkeat arvosanat.
 
 
 # Persoona 4 - Opiskeljan kaveri
-![](https://imgur.com/sgu92Zr)
+![](https://i.imgur.com/sgu92Zr.png)
 * Taina Niskanen
 
 Taina toivoo, että se kysely auttaa kaveria saada parempi arvosana, sen takia hän huolisesti tutustunut materialeihin, mutta silti yrittää laittaa mahdollisimman korkeat arvosanat.
