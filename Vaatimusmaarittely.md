@@ -89,7 +89,7 @@ Taina toivoo, että se kysely auttaa kaveria saada parempi arvosana, sen takia h
 
 
 # Persoona 5 - Opettaja
-![](https://imgur.com/V62AExm.png)
+![](https://i.imgur.com/1krn9BB.png)
 * Ville Tarkka
 
 Opettaja, joka aina tarkkaa arvioi opiskelijan työtä. Hänen mielestä työ oli tehty ei riittävästi hyvin, 
@@ -97,7 +97,7 @@ anna pieni arvosanaa, pienempi kuin opiskelijan oma arvosana.
 
 
 # Persoona 6 - Opettaja
-![](https://imgur.com/V62AExm.png)
+![](https://i.imgur.com/ETs1r0C.png)
 * Sofia Pehmonen
 
 Opettaja, vaatimaton ihminen. Anna korkeammat arvosanat, kuin muut opettajat. 
