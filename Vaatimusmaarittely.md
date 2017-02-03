@@ -182,7 +182,7 @@ Opettaja, vaatimaton ihminen. Anna korkeammat arvosanat, kuin muut opettajat.
 
 ...........
 
-![](https://openclipart.org/image/800px/svg_to_png/236916/1452485143.png&disposition=attachment)
+<img src="https://openclipart.org/image/800px/svg_to_png/236916/1452485143.png&disposition=attachment" width="100px" /)
 
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
