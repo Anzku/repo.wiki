@@ -90,7 +90,7 @@ Opettaja, vaatimaton ihminen. Anna korkeammat arvosanat, kuin muut opettajat.
 ## Asiakaspolku (Customer Journey)
 
 
-![](https://)
+![](https://i.imgur.com/GA6EBdy.png)
 
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
