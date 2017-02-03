@@ -4,7 +4,7 @@ Tämä on harjoitustyön etusivu
 
 
 
-# XXXX-palvelun vaatimusmäärittely
+# Palvelun vaatimusmäärittely
 
 
 ![](https://gdb.rferl.org/1F2EB6B4-7BC2-42AA-95BC-2EB5BEAE5DFA_mw1024_mh1024_s.jpg)
