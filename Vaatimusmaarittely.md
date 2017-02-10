@@ -110,7 +110,11 @@ Opettaja, vaatimaton ihminen. Anna korkeammat arvosanat, kuin muut opettajat.
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
+### Vaihtoehto 1
+
 ![](https://github.com/Anzku/repo/blob/master/usecase1.png?raw=true)
+
+### Vaihtoehto 2
 
 ![](https://github.com/Anzku/repo/blob/master/usecase2.PNG?raw=true)
 
