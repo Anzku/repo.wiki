@@ -110,7 +110,7 @@ Opettaja, vaatimaton ihminen. Anna korkeammat arvosanat, kuin muut opettajat.
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
-![](http://student.labranet.jamk.fi/~K8993/ohjelmistosuunnittelu/usecase1.png)
+![](https://github.com/Anzku/repo/blob/master/usecase1.png?raw=true)
 
 ![](http://student.labranet.jamk.fi/~K8993/ohjelmistosuunnittelu/usecase1.png)
 
