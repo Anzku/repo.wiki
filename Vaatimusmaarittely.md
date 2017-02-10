@@ -92,6 +92,10 @@ Opettaja, vaatimaton ihminen. Anna korkeammat arvosanat, kuin muut opettajat.
 
 ![](https://i.imgur.com/GA6EBdy.png)
 
+## Touchpoint kuva
+
+![](https://github.com/Anzku/repo/blob/master/touchpoint.PNG?raw=true)
+
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
