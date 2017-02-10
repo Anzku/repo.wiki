@@ -112,7 +112,7 @@ Opettaja, vaatimaton ihminen. Anna korkeammat arvosanat, kuin muut opettajat.
 
 ![](https://github.com/Anzku/repo/blob/master/usecase1.png?raw=true)
 
-![](http://student.labranet.jamk.fi/~K8993/ohjelmistosuunnittelu/usecase1.png)
+![](https://github.com/Anzku/repo/blob/master/usecase2.PNG?raw=true)
 
 ![](https://raw.githubusercontent.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/master/images/UseCase%20-%20Imgur.png)
 
