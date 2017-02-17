@@ -194,6 +194,7 @@ Opettaja, vaatimaton ihminen. Anna korkeammat arvosanat, kuin muut opettajat.
 ...........
 
 ![](https://openclipart.org/image/800px/svg_to_png/236916/1452485143.png&disposition=attachment)
+[Fluid UI prototyyppi](https://www.fluidui.com/editor/live/livePreview/cF9kSnpwZkFGMmFJNXlPUVRYRkFBbnRPc1B2MUVjb2FseA==)
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
 
