@@ -6,10 +6,7 @@ Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
 
 ## Kuva
 
-![](https://www.google.fi/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwjO0o2j08vSAhUBG5oKHRNrAMoQjRwIBw&url=http%3A%2F%2Fwww.publicdomainpictures.net%2Fview-image.php%3Fimage%3D154900%26picture%3D%26jazyk%3DRU&bvm=bv.149093890,d.bGs&psig=AFQjCNGaNhd-Fl2IjxyHLlX42ydrGH4iMQ&ust=1489225434667363)
-
-
-
+![](http://www.publicdomainpictures.net/pictures/160000/velka/uitgeput.jpg)
 
 ###Laatija Markus Jokinen.
 
