@@ -19,23 +19,23 @@
 
 ## Johdatus
 
-Tänne tulee jotakin myöhemmin
+Ohjelmiston vaatimusmäärittely on dokumentti, jossa kuvataan ohjelmistoprojektin tavoitteita ja vaatimuksia. Siinä määritellään miten lopullisen ohjelmiston tulisi toimia ja millä keinoilla nämä toiminnallisuudet saavutetaan. Toiminnallisuuksia kuvataan usein käyttötapausten avulla. Käyttötapaukset kuvaavat käyttäjän ja ohjelmiston välistä vuorovaikutusta. Vaatimusmäärittely jaotellaan pääpiirteissään kahteen osaan eli toiminnallisiin ja ei-toiminnallisiin vaatimuksiin. Ei-toiminnallisia vaatimuksia ovat laadulliset vaatimukset ja resurssivaatimukset. Eri osat voivat olla myös omia erillisiä dokumenttejaan. Vaatimusmäärittely tehdään yhdessä asiakkaan kanssa. (Wikipedia. 2015. Ohjelmiston vaatimusmäärittely.) 
 
 ### Palvelukuvaus
 
-...
+Ohjelmiston ”Thesis electronic system” suunnittelu. Ohjelmiston avulla käsitellään oppinäytetyön valmistaminen sähköisesti. 
 
 ### Vaatimusmäärittelytyön tilaaja
 
-...
+JAMK - Jyväskylän Ammattikorkeakoulu
 
 ### Vaatimusmäärittelyn toimittaja
 
-...
+Rintamäki Marko Tapani
 
 ## Asiakastarina
 
-...
+Jyväskylän Ammattikorkeakoulussa ei ole elektronista järjestelmää, jolla avulla olisi helppo käsitellä oppinäytetyön valmistamisprosesseja. Asiakas haluaisi automatisoida prosessit ja tehdä valmistamisprosessi selkeämpi ja helpompi. 
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
