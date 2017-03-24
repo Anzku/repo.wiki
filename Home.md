@@ -1,19 +1,13 @@
-TTOS0100 Kurssin harjoitustyö HT0
-
-Tämä on harjoitustyön etusivu
-
-
+###TTOS0100 Kurssin harjoitustyön etusivu 
 
 # Palvelun vaatimusmäärittely
 
-
 ![](https://gdb.rferl.org/1F2EB6B4-7BC2-42AA-95BC-2EB5BEAE5DFA_mw1024_mh1024_s.jpg)
-
 
 ### Tiedot
 
-* Nimimerkki
-* Versionumero X.Y.Z
+* Thesis electronic system
+* Versionumero v1.0.3
 * [Linkki vaatimusmäärittelyyn](vaatimusmaarittely)
 
 
