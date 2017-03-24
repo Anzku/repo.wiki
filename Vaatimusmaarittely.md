@@ -215,16 +215,7 @@ ER-kaavio
 |REQ002|Varmistaa, että palvelussa ei ole kätköjä, että se toimii 24/7|Kirjautuminen|Turvallisuusosasto|
 |REQ003|Testata ohjelmisto siirtonopeudella  5 Mb/s, varmistaa, että tiedot lähtevät ja saappuvat käytäjälle|Tiedon siirto|Beckend-kehittaja|
 |REQ004|Provosoida virhetilannetta ja tarkistaa, että järjestelmä lähettää kehittäjälle virheen tiedot automaattisesti|Tiedon siirto|Beckend-kehittaja|
-"|REQ005|Testata, että ei valtutettu henkilö ei voi saada tiedot tietokannasta. Testata kirjautuminen: 
-- oikea login ja väärä salasana
-- väärä login ja oikea salasana
-- väärä login ja väärä salasana 
-- oikea login ja tyhjä salasana
-- väärä login ja tyhjä salasana
-- tyhjä login ja oikea salasana
-- tyhjä login ja väärä salasana
-- tyhjä login ja tyhjä salasana
-- oikea login ja oikea salasana|Tiedonturvallisuus|Turvallisuusosasto|"
+|REQ005|Testata, että ei valtutettu henkilö ei voi saada tiedot tietokannasta. Testata kirjautuminen: - oikea login ja väärä salasana; - väärä login ja oikea salasana; - väärä login ja väärä salasana; - oikea login ja tyhjä salasana; - väärä login ja tyhjä salasana; - tyhjä login ja oikea salasana; - tyhjä login ja väärä salasana; - tyhjä login ja tyhjä salasana; - oikea login ja oikea salasana|Tiedonturvallisuus|Turvallisuusosasto|
 
 
 
