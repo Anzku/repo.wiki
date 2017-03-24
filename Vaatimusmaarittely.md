@@ -40,7 +40,7 @@ Jyväskylän Ammattikorkeakoulussa ei ole elektronista järjestelmää, jolla av
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
 
-# Persoona 1 - "ei paras" opiskelja
+### Persoona 1 - "ei paras" opiskelja
 
 ![](https://i.imgur.com/D2vOo7o.png) 
 * Pekka Hölmöläinen 
@@ -48,27 +48,27 @@ Jyväskylän Ammattikorkeakoulussa ei ole elektronista järjestelmää, jolla av
 Opiskelu menee vaikeasti, keskiarvosana on 2, mutta Pakalla on korkea itsearviointi. Pekan mielestä hän osaa paljon enemmän, kuin opettajat huomaavat. Ei pysty laittaa itselle matalat arvosanat.
 
 
-# Persoona 2 - erittäin ahkera opiskelja
+### Persoona 2 - erittäin ahkera opiskelja
 ![](https://imgur.com/V62AExm.png) 
 * Markus Viisas
 
 Ahkera opiskelija, opiskemu menee hienosti, keskiarvosana on 4,9. Markus on vaatimainen itselle ihminen. Markuksen mielestä hän ei ansaita maksimaalista arvosanaa, aina tuntuu, että työ ei ollut tehty riittävästi hyvin, hänen mielestä sen pitäisi olla vielä parempi, sen takia ei pysty antaa itselle korkeat arvosanat.
 
-# Persoona 3 - Opiskeljan kaveri
+### Persoona 3 - Opiskeljan kaveri
 ![](https://i.imgur.com/RBiajCW.png)
 * Linda Kiireinen
 
 Lindalla on aina kiire, ei hirveästi kiinnostunut tutustua materiaaliin, jota pitää arvioda, sen takia hän heittaa arvosanat perusteettomasti. Että arvosanat näyttäisi todellisimmalta, hän ei laita liian korkeat arvosanat.
 
 
-# Persoona 4 - Opiskeljan kaveri
+### Persoona 4 - Opiskeljan kaveri
 ![](https://i.imgur.com/sgu92Zr.png)
 * Taina Niskanen
 
 Taina toivoo, että se kysely auttaa kaveria saada parempi arvosana, sen takia hän huolisesti tutustunut materialeihin, mutta silti yrittää laittaa mahdollisimman korkeat arvosanat.
 
 
-# Persoona 5 - Opettaja
+### Persoona 5 - Opettaja
 ![](https://i.imgur.com/1krn9BB.png)
 * Ville Tarkka
 
@@ -76,7 +76,7 @@ Opettaja, joka aina tarkkaa arvioi opiskelijan työtä. Hänen mielestä työ ol
 anna pieni arvosanaa, pienempi kuin opiskelijan oma arvosana.
 
 
-# Persoona 6 - Opettaja
+### Persoona 6 - Opettaja
 ![](https://i.imgur.com/ETs1r0C.png)
 * Sofia Pehmonen
 
