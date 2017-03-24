@@ -140,61 +140,16 @@ Opettaja, vaatimaton ihminen. Anna korkeammat arvosanat, kuin muut opettajat.
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
-.........
-
-### Suorituskyky? (Performance)
-
-.........
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+|Id|Vaatimuksen kuvaus|kategoria|Vastuullinen|
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-
-### Luotettavuus?
-
-....
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-
-
-### Tietoturva?
-
-.....
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-
-### Käytettävyys
-
-.....
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-
+|REX001|Näytön tarkkuus alle 800x600|Käytettävyys|Frontend-kehittaja|
+|REX002|Internet nopeus alle 56 kbit/s|Luotettavuus|Beckend-kehittaja|
+|REX003|RAM alle 500Mb|Suorituskyky|Beckend-kehittaja|
+|REX004|CPU alle 150 MHz|Suorituskyky|Beckend-kehittaja|
+|REX005|Näytönohjain alle 512Mb|Käytettävyys|Frontend-kehittaja|
 
 ## Palvelu MockUp-prototyyppi
 
-
-...........
-
-![](https://openclipart.org/image/800px/svg_to_png/236916/1452485143.png&disposition=attachment)
 ![](https://github.com/Anzku/repo/blob/master/Prototyypi.PNG?raw=true)
 [Fluid UI prototyyppi](https://www.fluidui.com/editor/live/livePreview/cF9kSnpwZkFGMmFJNXlPUVRYRkFBbnRPc1B2MUVjb2FseA==)
 
