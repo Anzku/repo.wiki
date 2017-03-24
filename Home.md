@@ -1,4 +1,4 @@
-###TTOS0100 Kurssin harjoitustyön etusivu 
+### TTOS0100 Kurssin harjoitustyön etusivu 
 
 # Palvelun vaatimusmäärittely
 
