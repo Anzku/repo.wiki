@@ -10,7 +10,7 @@
 * [Yleinen käyttötapaus](#yleiset-k%C3%A4ytt%C3%B6tapaukset-general-use-cases)
 * [Yleiset toiminnalliset vaatimukset](#palveluun-liittyv%C3%A4t-toiminnalliset-vaatimukset-functional-requirements)
 * [Yleiset ei-toiminnalliset vaatimukset](#palveluun-liittyv%C3%A4t-ei-toiminnalliset-vaatimukset-non-functional-requirements)
-* [Palvelu MockUp](#palvelu-mockup-prototyyppi)
+* [Prototyyppi](#palvelu-mockup-prototyyppi)
 * [Tärkeimmät ominaisuudet](#t%C3%A4rkeimm%C3%A4t-tunnistetut-ominaisuudet-features)
 * [Palvelun/ohjelmiston arkkitehtuuri]()
 * [Testaus ja laadunvarmistus]()
@@ -119,9 +119,9 @@ Opettaja, vaatimaton ihminen. Anna korkeammat arvosanat, kuin muut opettajat.
 [Non Functional Requirements](https://github.com/Anzku/repo/wiki/Ei-toiminnalliset-vaatimukset)
 
 
-## Palvelu MockUp-prototyyppi
+## Prototyyppi
 
-![](https://github.com/Anzku/repo/blob/master/Prototyypi.PNG?raw=true)
+[![](https://github.com/Anzku/repo/blob/master/Prototyypi.PNG?raw=true)](https://www.fluidui.com/editor/live/livePreview/cF9kSnpwZkFGMmFJNXlPUVRYRkFBbnRPc1B2MUVjb2FseA==)
 [Fluid UI prototyyppi](https://www.fluidui.com/editor/live/livePreview/cF9kSnpwZkFGMmFJNXlPUVRYRkFBbnRPc1B2MUVjb2FseA==)
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
