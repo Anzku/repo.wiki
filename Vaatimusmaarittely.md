@@ -8,7 +8,7 @@
 * [Sidosryhmäkuva](#sidosryhm%C3%A4kuva-stakeholder-map)
 * [Asiakaspolku](#asiakaspolku-customer-journey)
 * [Yleinen käyttötapaus](#yleiset-k%C3%A4ytt%C3%B6tapaukset-general-use-cases)
-* [Yleiset toiminnalliset vaatimukset](#tuotteen-yleisi%C3%A4-vaatimuksia-ja-rajoituksia-general-requirements-and-restrictions)
+* [Yleiset toiminnalliset vaatimukset](#palveluun-liittyv%C3%A4t-toiminnalliset-vaatimukset-functional-requirements)
 * [Yleiset ei-toiminnalliset vaatimukset]()
 * [Palvelu MockUp](#palvelu-mockup-prototyyppi)
 * [Tärkeimmät ominaisuudet](#t%C3%A4rkeimm%C3%A4t-tunnistetut-ominaisuudet-features)
@@ -111,25 +111,14 @@ Opettaja, vaatimaton ihminen. Anna korkeammat arvosanat, kuin muut opettajat.
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
-|Id|Vaatimuksen kuvaus|kategoria|Vastuullinen|
-|:-:|:-:|:-:|:-:|
-|REQ001|Mahdollisuus päästä palveluun älypuhelimelta|Design|Frontend-kehittaja|
-|REQ002|Mahdollisuus päästä palveluun 24/7|Kirjautuminen|Turvallisuusosasto|
-|REQ003|Tiedon siirto nopeudella minimum 5 Mb/s|Tiedon siirto|Beckend-kehittaja|
-|REQ004|Järjestelmä lähettää kehittäjälle virheen tiedot automaattisesti|Tiedon siirto|Beckend-kehittaja|
-|REQ005|Ei valtutettu henkilö ei voi saada tiedot tietokannasta|Tiedonturvallisuus|Turvallisuusosasto|
+[Functional Requirements](https://github.com/Anzku/repo/wiki/Toiminnalliset-vaatimukset)
 
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
-|Id|Vaatimuksen kuvaus|kategoria|Vastuullinen|
-|:-:|:-:|:-:|:-:|
-|REX001|Näytön tarkkuus alle 800x600|Käytettävyys|Frontend-kehittaja|
-|REX002|Internet nopeus alle 56 kbit/s|Luotettavuus|Beckend-kehittaja|
-|REX003|RAM alle 500Mb|Suorituskyky|Beckend-kehittaja|
-|REX004|CPU alle 150 MHz|Suorituskyky|Beckend-kehittaja|
-|REX005|Näytönohjain alle 512Mb|Käytettävyys|Frontend-kehittaja|
+[Non Functional Requirements](https://github.com/Anzku/repo/wiki/Ei-toiminnalliset-vaatimukset)
+
 
 ## Palvelu MockUp-prototyyppi
 
