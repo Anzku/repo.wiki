@@ -12,40 +12,40 @@ Järjestelmä, jolle saa kirjautua web-selaimella
 Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
 
 * [Käyttötapaus "Kirjautuminen"](https://github.com/Anzku/repo/wiki/K%C3%A4ytt%C3%B6tapaus-%22Kirjautuminen%22)
-* [Use Case 2](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/pohja-kayttotapauskuvaus.md)
 
 
 ### Mahdolliset käyttäjätarinat (User Storys)
 
-* _Käyttäjänä haluan, että lorem ipsum on näkyvillä koko käytön ajan, koska se tuo minulle turvallisen olon_
-* _Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa!_
+* _Vain valtutettu käyttäjä voi kirjaudu ja saada tiedot tietokannasta_
+* _Asiakas haluaa, että käyttäjällä olisi mahdollisuus rekisteröidä_
 #3
 
-### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
+### Ominaisuuteen liittyvät käyttöliittymänäkymät
 
-![](https://openclipart.org/image/300px/svg_to_png/178764/1370010418.png&disposition=attachment)
+![](https://github.com/Anzku/repo/raw/master/Prototyypi.PNG?raw=true)
+![](https://github.com/Anzku/repo/blob/master/Prototyypi3.PNG?raw=true)
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä näkee jatkuvasti ruudulla "Lorem Ipsum"-viestin
-* Tervehdysviesti on pääkäyttäjän muokattavissa
+* Käyttäjä avaa web-sivu ja näkee tervehdyksen, samalla sivulla hän voi syöttää login ja salasana
+* Käyttäjä paina "Create an account" and pääsee rekisteröinti sivulle
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Uuden tervehdysviestin generointi saa kestää < 0.5 s
-* 
+* Internet nopeus alle 56 kbit/s
+
 
 ### Ominaisuuteen liittyvät rajaukset
 
-* Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
+* Järjestelmä, jolle saa kirjautua web-selaimella
 
 
 ### Ominaisuuuteen liittyävät testitapaukset
 
 | Testi  | Testin lähde  | Kuka vastaa  |
 |:-: | :-:|:-:|
-| [Testitapaus 1](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  | Use Case 1  |  |
+| [Testitapaus 1](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  | Ominaisuus 001  |  |
 | [Testitapaus 2](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  |  |  |
 | [Testitapaus 3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  | Use Case 2 |  |
 | [Testitapaus 4](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  | Vaatimus REQ001 |  |
