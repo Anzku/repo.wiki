@@ -99,7 +99,7 @@ Opettaja, vaatimaton ihminen. Anna korkeammat arvosanat, kuin muut opettajat.
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
-![General Requirements and restrictions](https://github.com/Anzku/repo/wiki/Yleisi%C3%A4-vaatimuksia-ja-rajoituksia)
+[General Requirements and restrictions](https://github.com/Anzku/repo/wiki/Yleisi%C3%A4-vaatimuksia-ja-rajoituksia)
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
