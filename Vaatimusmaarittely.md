@@ -153,7 +153,7 @@ Opettaja, vaatimaton ihminen. Anna korkeammat arvosanat, kuin muut opettajat.
 
 
 
-[Arkkitehtuuriin/teknologiaan liityvät vaatimukset] (https://github.com/Anzku/repo/wiki/A-Vaatimukset)
+[Arkkitehtuuriin/teknologiaan liityvät vaatimukset](https://github.com/Anzku/repo/wiki/A-Vaatimukset)
 
 ### Yleinen tietokantakuvaus (Database ER-diagram)
 
