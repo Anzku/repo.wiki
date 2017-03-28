@@ -1,4 +1,4 @@
-Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
+## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
 |Id|Vaatimuksen kuvaus|kategoria|Vastuullinen|
 |:-:|:-:|:-:|:-:|
