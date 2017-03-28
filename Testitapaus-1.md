@@ -24,7 +24,8 @@ Testata, että ei valtutettu henkilö ei voi saada tiedot tietokannasta.
 
 
 Askel ja odotettu tulos
-
+|#|Askel|Odotettu tulos|
+|:-: | :-:|:-:|
 |1|oikea login ja väärä salasana|Kirjautuminen ei onnistu|
 |2|väärä login ja oikea salasana|Kirjautuminen ei onnistu|
 |3|väärä login ja väärä salasana|Kirjautuminen ei onnistu|
