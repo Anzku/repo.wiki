@@ -122,6 +122,8 @@ Opettaja, vaatimaton ihminen. Anna korkeammat arvosanat, kuin muut opettajat.
 ## Prototyyppi
 
 [![](https://github.com/Anzku/repo/blob/master/Prototyypi.PNG?raw=true)](https://www.fluidui.com/editor/live/livePreview/cF9kSnpwZkFGMmFJNXlPUVRYRkFBbnRPc1B2MUVjb2FseA==)
+[![](https://raw.githubusercontent.com/Anzku/repo/master/Prototyypi2.PNG)](https://www.fluidui.com/editor/live/livePreview/cF9kSnpwZkFGMmFJNXlPUVRYRkFBbnRPc1B2MUVjb2FseA==)
+
 [Fluid UI prototyyppi](https://www.fluidui.com/editor/live/livePreview/cF9kSnpwZkFGMmFJNXlPUVRYRkFBbnRPc1B2MUVjb2FseA==)
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
