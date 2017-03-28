@@ -4,9 +4,9 @@ Käyttäjä avaa järjestelmää web-selaimella.
 
 ## Kuva
 
-![](https://camo.githubusercontent.com/4ce32fcd27c7e529abe6266f2f5d82fcc36bb824/68747470733a2f2f692e696d6775722e636f6d2f315137376770742e706e67)
+![](https://github.com/Anzku/repo/blob/master/users.jpg?raw=true)
 
-###Laatija Juha Talonpoika.
+### Laatija Juha Talonpoika.
 
   * Päiväys / Versio	
   12.3.2017/v.01
