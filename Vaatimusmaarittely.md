@@ -163,9 +163,8 @@ Opettaja, vaatimaton ihminen. Anna korkeammat arvosanat, kuin muut opettajat.
 
 ### Yleinen tietokantakuvaus (Database ER-diagram)
 
-ER-kaavio
 
-![](https://)
+[ER-kaavio](https://camo.githubusercontent.com/cef82b63f18af3fc29739c4bcf5e80921585aecb/68747470733a2f2f692e696d6775722e636f6d2f474136454264792e706e67)
 
 
 # Testauksen vaatimukset (Testing requirements)
