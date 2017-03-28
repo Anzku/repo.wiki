@@ -151,15 +151,9 @@ Opettaja, vaatimaton ihminen. Anna korkeammat arvosanat, kuin muut opettajat.
 
 # Arkkitehtuuriin/teknologiaan liityvät vaatimukset
 
-### Ylläpito (Maintenance)
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Yllläpito | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tekninen | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
+
+[Arkkitehtuuriin/teknologiaan liityvät vaatimukset] (https://github.com/Anzku/repo/wiki/A-Vaatimukset)
 
 ### Yleinen tietokantakuvaus (Database ER-diagram)
 
