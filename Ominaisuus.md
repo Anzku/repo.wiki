@@ -43,8 +43,8 @@ Käyttäjä kirjaudu järjestelmään silloin, kun samanaikaisesti käyttävät 
 
 | Testi  | Testin lähde  | Kuka vastaa  |
 |:-: | :-:|:-:|
-| [Testitapaus 1](https://github.com/Anzku/repo/wiki/Testitapaus-1)  | Ominaisuus |  |
-| [Testitapaus 2](https://github.com/Anzku/repo/wiki/Testitapaus-1)  | Ominaisuus |  |
+| [Testitapaus 2](https://github.com/Anzku/repo/wiki/Testitapaus-TCID1235)  | Ominaisuus |  |
+
 
 
 
