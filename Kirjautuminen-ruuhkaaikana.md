@@ -1,6 +1,6 @@
 ## Kirjautuminen
 
-Käyttäjä avaa järjestelmää web-selaimella. 
+Käyttäjä avaa järjestelmää ruuhkaaikana. 
 
 ## Kuva
 
