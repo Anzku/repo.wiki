@@ -22,8 +22,7 @@ Käyttäjä kirjaudu järjestelmään silloin, kun samanaikaisesti käyttävät 
 
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät
 
-![](https://github.com/Anzku/repo/raw/master/Prototyypi.PNG?raw=true)
-![](https://github.com/Anzku/repo/blob/master/Prototyypi3.PNG?raw=true)
+![](https://github.com/Anzku/repo/blob/master/Prototyypi4.PNG?raw=true)
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
