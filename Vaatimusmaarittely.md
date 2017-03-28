@@ -133,12 +133,10 @@ Opettaja, vaatimaton ihminen. Anna korkeammat arvosanat, kuin muut opettajat.
 | Ominaisuus | Prioriteetti | Muuta |
 | :-: | :-: | :-: |
 | [Ominaisuus 1](https://github.com/Anzku/repo/wiki/Ominaisuus-001) | | |
-| [Ominaisuus 2](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 4](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 5](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 6](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 7](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
+| [Ominaisuus 2](https://github.com/Anzku/repo/wiki/Ominaisuus) | | |
+| [Ominaisuus 3](https://github.com/Anzku/repo/wiki/Ominaisuus) | | |
+| [Ominaisuus 4](https://github.com/Anzku/repo/wiki/Ominaisuus) | | |
+| [Ominaisuus 5](https://github.com/Anzku/repo/wiki/Ominaisuus) | | |
 
 
 
@@ -146,10 +144,11 @@ Opettaja, vaatimaton ihminen. Anna korkeammat arvosanat, kuin muut opettajat.
 
 | Aika + Ominaisuuus | Kuvaus | Vastuu | Prioriteetti |
 |:-:|:-:|:-:|:-:|
-| 1.1.201x [Ominaisuus 1](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| 1.4.201x [Ominaisuus 2](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| 15.4.201x [Ominaisuus 3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| 5.5.201x [Ominaisuus 4](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
+| 14.3.2017 [Ominaisuus 1](https://github.com/Anzku/repo/wiki/Ominaisuus-001) | | |
+| 16.3.2017 [Ominaisuus 2](https://github.com/Anzku/repo/wiki/Ominaisuus) | | |
+| 18.3.2017 [Ominaisuus 3](https://github.com/Anzku/repo/wiki/Ominaisuus) | | |
+| 23.3.2017 [Ominaisuus 4](https://github.com/Anzku/repo/wiki/Ominaisuus) | | |
+| 26.3.2017 [Ominaisuus 5](https://github.com/Anzku/repo/wiki/Ominaisuus) | | |
 
 
 # Palvelun/ohjelmiston arkkitehtuuri 
