@@ -128,16 +128,7 @@ Opettaja, vaatimaton ihminen. Anna korkeammat arvosanat, kuin muut opettajat.
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
 
-.........
-
-| Ominaisuus | Prioriteetti | Muuta |
-| :-: | :-: | :-: |
-| [Ominaisuus 1](https://github.com/Anzku/repo/wiki/Ominaisuus-001) | | |
-| [Ominaisuus 2](https://github.com/Anzku/repo/wiki/Ominaisuus) | | |
-| [Ominaisuus 3](https://github.com/Anzku/repo/wiki/Ominaisuus) | | |
-| [Ominaisuus 4](https://github.com/Anzku/repo/wiki/Ominaisuus) | | |
-| [Ominaisuus 5](https://github.com/Anzku/repo/wiki/Ominaisuus) | | |
-
+[Features](https://github.com/Anzku/repo/wiki/T%C3%A4rkeimm%C3%A4t-tunnistetut-ominaisuudet)
 
 
 ## Julkaisun suunnitelma
