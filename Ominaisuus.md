@@ -11,7 +11,7 @@ Mahdollisuus päästä palveluun 24/7
 
 Käyttäjä kirjaudu järjestelmään silloin, kun samanaikaisesti käyttävät 200 muita käyttäjä samaa järjestelmää
 
-* [Käyttötapaus "Kirjautuminen ruuhkaaikana"](https://github.com/Anzku/repo/wiki/K%C3%A4ytt%C3%B6tapaus-%22Kirjautuminen2%22)
+* [Käyttötapaus "Kirjautuminen ruuhkaaikana"](https://github.com/Anzku/repo/wiki/Kirjautuminen-ruuhkaaikana)
 
 
 ### Mahdolliset käyttäjätarinat (User Storys)
